@@ -7,7 +7,7 @@ import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 import java.util.List;
 @RestController
-@RequestMapping("/usuario-aluno")
+@RequestMapping("/usuario-paciente")
 @RequiredArgsConstructor
 public class UsuarioRelacaoController {
     private final RelacaoUsuarioService service;
